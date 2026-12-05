@@ -131,7 +131,7 @@ def organize_files():
     # Already organized files are excluded.
     files = [
         item for item in SOURCE_DIR.iterdir()
-        if item.is_file()
+        if item.is_file() and item.name != ".gitkeep"
     ]
 
     if not files:
